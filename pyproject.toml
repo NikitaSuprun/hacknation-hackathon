@@ -11,7 +11,7 @@ dependencies = []
 [dependency-groups]
 db = [
   "databricks-sql-connector>=4.0",
-  "databricks-sdk>=0.44",
+  "databricks-sdk>=0.122.0",
   "pyarrow>=19",
   "python-dotenv>=1.0",
 ]
